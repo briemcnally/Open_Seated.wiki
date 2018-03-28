@@ -2,7 +2,7 @@
 
 ***
 * App
-    NavBar 
-    MainPage 
-    Footer 
+    -NavBar 
+    -MainPage 
+    -Footer 
 
