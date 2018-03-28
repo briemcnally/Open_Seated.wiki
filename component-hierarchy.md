@@ -1,42 +1,39 @@
-# General 
+# Nothing Bundt Seats Component Hierarchy
 
 ***
+
+## General 
+
 * App
     * NavBar 
     * MainPage 
     * Footer 
 
-# Session Form 
-
-***
+## Session Form 
 
 * SessionFormContainer
    * SessionForm
 
-#Reservation Search
+## Reservation Search
 
-***
 * ReservationSearchIndexContainer
     * ReservationSearchIndex
         * ReservationSearchIndexItem
 
 
-#User Profile 
+## User Profile 
 
-***
 * UserProfileIndexContainer 
     * UserReservationIndex
         * UserReservationIndexItem
 
-#Restaurant Profile
+## Restaurant Profile
 
-***
 * RestaurantProfileIndexContainer
     * RestaurantReservationIndex
         * RestaurantReservationIndexItem
 
-#Review Form 
+## Review Form 
 
-***
 * ReviewFormContainer 
     *ReviewForm 
