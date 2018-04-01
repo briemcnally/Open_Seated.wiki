@@ -1,5 +1,5 @@
 Welcome to the nothing_bundt_seats wiki!
-# Nothing Bundt Seats Documents
+# Seated Proposal
 
 ***
 [Nothing Bundt Seats Heroku]() (this link doesn't work yet)
