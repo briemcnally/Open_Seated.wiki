@@ -1,3 +1,4 @@
+# MVP List
 Nothing Bundt Seats, an OpenTable clone, is an online restaurant reservation application that also allows users to publicly share restaurant reviews that can be viewed by other users. 
 # 1. Hosting on Heroku 
 # 2 New account creation, login, and guest/demo login 
