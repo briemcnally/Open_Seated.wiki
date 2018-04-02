@@ -1,18 +1,32 @@
-# Nothing Bundt Seats Component Hierarchy
+# Seated Component Hierarchy
 
 ***
 
 ## General 
+* `Root`
+    * `App`
+        * `NavBar`
+        * `MainPage`
+        * `Footer`
 
-* App
-    * NavBar 
-    * MainPage 
-    * Footer 
+## NavBar 
+* `NavBar`
+    * Components:
+        * `SessionButtonsContainer` + `SessionButtons`
+            * State: `session`
 
-## Session Form 
+## MainPage
+* `MainPage`
+    * `RestaurantSearchContainer`
+    * `RestaurantIndexContainer`
+    * `RestaurantShowContainer`
+    * `ReviewIndexContainer` 
 
-* SessionFormContainer
-   * SessionForm
+## `Session Form`
+
+* `SessionFormContainer` + `SessionForm`
+    * Route: `/#/login` `/#/signup`
+    * State: `errors`
 
 ## Reservation Search
 
