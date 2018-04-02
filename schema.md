@@ -25,6 +25,8 @@
 |`state`      | string| not null, indexed |
 |`zip_code`      | integer| not null |
 |`num_seats`     | integer| not null |
+|`cuisine`     | string | not null |
+|`img_url`     | string | optional, array |
 |`phone_number`      | string| not null |
 |`created_at`     | date time| not null |
 |`updated_at`     | date time| not null |
@@ -38,8 +40,27 @@
 |`id`      | integer| not null, primary key |
 |`user_id`      | integer| not null, indexed, foreign key|
 |`restaurant_id`      | integer| not null, indexed, foreign key |
+|`date`     | date time| not null |
 |`time`      | date time | not null |
 |`num_guests`      | date time | not null |
+|`created_at`     | date time| not null |
+|`updated_at`     | date time| not null |
+* `user_id` references `users`
+* `restaurant_id` references `restaurants`
+* index on `[:user_id, :restaurant_id], unique: true`
+* index on `:user_id, unique: true`
+
+## `reviews`
+| column name        | data type           | details  |
+| ------------- |:-------------:| -----:|
+|`id`      | integer| not null, primary key |
+|`author_id`      | integer| not null, indexed, foreign key|
+|`restaurant_id`      | integer| not null, indexed, foreign key |
+|`body`      | string | not null |
+|`food`      | integer | not null |
+|`service`      | integer | not null |
+|`ambience`      | integer | not null |
+|`value`      | integer | not null |
 |`created_at`     | date time| not null |
 |`updated_at`     | date time| not null |
 
