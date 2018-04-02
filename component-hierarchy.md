@@ -21,29 +21,29 @@
     * `RestaurantIndexContainer` + `RestaurantIndex` + `ReviewIndexItem` 
     * `RestaurantShowContainer` + `RestaurantShow`
 
-## `Session Form`
+## Session Form
 
 * `SessionFormContainer` + `SessionForm`
     * Route: `/#/login` `/#/signup`
     * State: `errors`
 
-## `Reservation Search`
+## Reservation Search
 
 * `ReservationSearchFormContainer`
     * `ReservationSearchFormContainer`
  
-## `User Profile 
+## User Profile 
 
-* `UserProfileIndexContainer`
+* `UserProfileIContainer`
     * `UserReservationIndex`
         * `UserReservationIndexItem`
 
-## `Restaurants`
+## Restaurants
  * `RestaurantSearchContainer`+ `RestaurantSearch`
  * `RestaurantIndexContainer` + `RestaurantIndex` + `ReviewIndexItem` 
  * `RestaurantShowContainer` + `RestaurantShow`
 
-## `Reviews`
+## Reviews
 
 * `ReviewFormContainer` + `ReviewForm`
 * `ReviewIndexContainer` + `ReviewIndex` `ReviewIndexItem`
