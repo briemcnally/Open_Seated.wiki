@@ -1,33 +1,57 @@
-## Users
+# Database Schema 
 
-***
-* id: integer, not null, primary key
-* username: string, not null, indexed, unique 
-* email: string, not null, indexed, unique 
-* password_digest: string, not null
-* session_token: string, not null, indexed, unique 
-* create_at: date time, not null
-* create_at: date time, not null
-* updated_at: date
+## `user` 
+| column name        | data type           | details  |
+| ------------- |:-------------:| -----:|
+|`id`      | integer| not null, primary key |
+|`username`      | string| not null, indexed, unique |
+|`email`      | string| not null, indexed, unique |
+|`img_url`      | string| optional |
+|`password_digest`      | string| not null |
+|`session_token`     | string| not null, indexed, unique |
+|`created_at`     | date time| not null |
+|`updated_at`     | date time| not null |
+* index on `username, unique: true`
+* index on `email, unique true`
+* index on `session_token, unique: true`
 
-## Restaurants
+## `restaurants`
+| column name        | data type           | details  |
+| ------------- |:-------------:| -----:|
+|`id`      | integer| not null, primary key |
+|`name`      | string| not null, indexed, unique |
+|`street_address`      | string| not null, indexed, unique |
+|`city`     | string| not null, indexed |
+|`state`      | string| not null, indexed |
+|`zip_code`      | integer| not null |
+|`num_seats`     | integer| not null |
+|`phone_number`      | string| not null |
+|`created_at`     | date time| not null |
+|`updated_at`     | date time| not null |
 
-***
+* index on `name, unique: true`
+* index on `street_address, unique: true`
 
-* id: integer, not null, primary key
-* name: string, not null, indexed, unique 
-* street_address: string, not null, indexed, unique
-* state: string, not null, indexed, unique
-* city: string, not null, indexed, unique
-* num_seats: integers, not_null 
-* hours_op:
-* create_at: date time, not null
-* create_at: date time, not null
-* updated_at: date
+## `reservations`
+| column name        | data type           | details  |
+| ------------- |:-------------:| -----:|
+|`id`      | integer| not null, primary key |
+|`user_id`      | integer| not null, indexed, foreign key|
+|`restaurant_id`      | integer| not null, indexed, foreign key |
+|`time`      | date time | not null |
+|`num_guests`      | date time | not null |
+|`created_at`     | date time| not null |
+|`updated_at`     | date time| not null |
 
-## Favorites 
-
-***
-* id: integer, not null, primary key
-* user_id: integer, not null, indexed, foreign key
-* restaurant_id: integer, not null, indexed, foreign key
+## `favorites`
+| column name        | data type           | details  |
+| ------------- |:-------------:| -----:|
+|`id`      | integer| not null, primary key |
+|`user_id`      | integer| not null, indexed, foreign key|
+|`restaurant_id`      | integer| not null, indexed, foreign key |
+|`created_at`     | date time| not null |
+|`updated_at`     | date time| not null |
+* `user_id` references `users`
+* `restaurant_id` references `restaurants`
+* index on `[:user_id, :restaurant_id], unique: true`
+* index on `:user_id, unique: true`
