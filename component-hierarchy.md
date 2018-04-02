@@ -17,10 +17,9 @@
 
 ## MainPage
 * `MainPage`
-    * `RestaurantSearchContainer`
-    * `RestaurantIndexContainer`
-    * `RestaurantShowContainer`
-    * `ReviewIndexContainer` 
+    * `RestaurantSearchContainer`+ `RestaurantSearch`
+    * `RestaurantIndexContainer` + `RestaurantIndex` + `ReviewIndexItem` 
+    * `RestaurantShowContainer` + `RestaurantShow`
 
 ## `Session Form`
 
@@ -28,26 +27,26 @@
     * Route: `/#/login` `/#/signup`
     * State: `errors`
 
-## Reservation Search
+## `Reservation Search`
 
-* ReservationSearchIndexContainer
-    * ReservationSearchIndex
-        * ReservationSearchIndexItem
+* `ReservationSearchFormContainer`
+    * `ReservationSearchFormContainer`
+ 
+## `User Profile 
 
+* `UserProfileIndexContainer`
+    * `UserReservationIndex`
+        * `UserReservationIndexItem`
 
-## User Profile 
+## `Restaurants`
+ * `RestaurantSearchContainer`+ `RestaurantSearch`
+ * `RestaurantIndexContainer` + `RestaurantIndex` + `ReviewIndexItem` 
+ * `RestaurantShowContainer` + `RestaurantShow`
 
-* UserProfileIndexContainer 
-    * UserReservationIndex
-        * UserReservationIndexItem
+## `Reviews`
 
-## Restaurant Profile
+* `ReviewFormContainer` + `ReviewForm`
+* `ReviewIndexContainer` + `ReviewIndex` `ReviewIndexItem`
 
-* RestaurantProfileIndexContainer
-    * RestaurantReservationIndex
-        * RestaurantReservationIndexItem
-
-## Review Form 
-
-* ReviewFormContainer 
-     *ReviewForm 
+## Favorites 
+* `FavoriteFormContainer` `FavoriteForm`
