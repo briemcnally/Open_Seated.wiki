@@ -1,4 +1,4 @@
-Welcome to the nothing_bundt_seats wiki!
+Welcome to the Seated wiki!
 # Seated Proposal
 
 ***
