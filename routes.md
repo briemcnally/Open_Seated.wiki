@@ -19,7 +19,7 @@
 * `DELETE /api/restaurants/:id` (delete a restaurant)
 
 **`search`**
-* `GET /api/search/?phrase=<phrase_to_search> (search database given search term)
+* `GET /api/search/?phrase=<phrase_to_search>` (search database given search term)
 
 **`reservations`**
 * `POST /api/restaurants/:id/reservations` (create a reservation)
