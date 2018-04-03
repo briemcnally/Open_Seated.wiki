@@ -30,7 +30,6 @@
 |`phone_number`      | string| not null |
 |`created_at`     | date time| not null |
 |`updated_at`     | date time| not null |
-
 * index on `name, unique: true`
 * index on `street_address, unique: true`
 
@@ -40,9 +39,8 @@
 |`id`      | integer| not null, primary key |
 |`user_id`      | integer| not null, indexed, foreign key|
 |`restaurant_id`      | integer| not null, indexed, foreign key |
-|`date`     | date time| not null |
-|`time`      | date time | not null |
-|`num_guests`      | date time | not null |
+|`date time`     | date time| not null |
+|`num_guests`      | integer | not null |
 |`created_at`     | date time| not null |
 |`updated_at`     | date time| not null |
 * `user_id` references `users`
@@ -63,6 +61,11 @@
 |`value`      | integer | not null |
 |`created_at`     | date time| not null |
 |`updated_at`     | date time| not null |
+* `author_id` references `users`
+* `restaurant_id` references `restaurants`
+* index on `[:user_id, :restaurant_id], unique: true`
+* index on `:user_id, unique: true`
+
 
 ## `favorites`
 | column name        | data type           | details  |
