@@ -9,11 +9,23 @@ Seated, an OpenTable clone, is an online restaurant reservation application that
 * Can search restaurants by location, restaurant, or cuisine
 * Can search restaurants by number of people
 * Can search restaurants by date and time 
+* Adequate styling
+* Smooth, bug-free navigation
+* Seeded with info to demonstrate the feature
 # 4 Reservations
 * Logged in users can create reservations 
+* Adequate styling
+* Smooth, bug-free navigation
+* Seeded with info to demonstrate the feature
 # 5 Ratings/reviews
 * Logged in users can give a rating out of 5 stars 
-* Logged in users can post comment reviews 
+* Logged in users can post comment reviews
+* Adequate styling
+* Smooth, bug-free navigation
+* Seeded with info to demonstrate the feature
 # 6 Favorites
 * Logged in users can keep track of favorite restaurants 
+* Adequate styling
+* Smooth, bug-free navigation
+* Seeded with info to demonstrate the feature
 # 7 Production README
