@@ -25,13 +25,14 @@
 |`state`      | string| not null, indexed |
 |`zip_code`      | integer| not null |
 |`num_seats`     | integer| not null |
-|`cuisine`     | string | not null |
+|`cuisine`     | ENUM | not null |
 |`img_url`     | string | optional, array |
 |`phone_number`      | string| not null |
 |`created_at`     | date time| not null |
 |`updated_at`     | date time| not null |
 * index on `name, unique: true`
 * index on `street_address, unique: true`
+* cuisine enum ('American', 'Italian', 'Steakhouse', 'Seafood', 'French', 'Indian', 'Mexican', 'Japanese', 'Chinese', 'Greek/Mediterranean', 'Thai', 'Vietnamese') 
 
 ## `reservations`
 | column name        | data type           | details  |
