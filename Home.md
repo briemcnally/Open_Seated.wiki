@@ -2,7 +2,7 @@ Welcome to the Seated wiki!
 # Seated Proposal
 
 ***
-[Nothing Bundt Seats Heroku]() (this link doesn't work yet)
+[OpenSeated Heroku](https://open-seated.herokuapp.com/#/)
 * [MVP List](mvp-list)
 * [Schema](schema)
 * [Routes](routes)
